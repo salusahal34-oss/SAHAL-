@@ -1,49 +1,283 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    color:#fff;
+}
+
+/* Navigation */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+}
+
+nav h2{
+    color:#fff;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    min-height:90vh;
+    padding:40px;
+}
+
+.profile{
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:#fff;
+    padding:8px;
+    margin:20px;
+    box-shadow:0 0 30px rgba(255,255,255,.4);
+}
+
+.profile img{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.content{
+    max-width:550px;
+    margin:20px;
+}
+
+.content h1{
+    font-size:50px;
+}
+
+.content h3{
+    color:#ffe600;
+    margin:15px 0;
+}
+
+.content p{
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#ffe600;
+    color:#000;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* Cards */
+.section{
+    padding:60px 10%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    color:#333;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:25px;
+    background:rgba(0,0,0,.2);
+    margin-top:40px;
+}
+</style>
+
 </head>
+
 <body>
 
-    <header>
-        <h1>Your Name</h1>
-        <p>Student | Web Developer | Designer</p>
-    </header>
+<nav>
+<h2>My Portfolio</h2>
 
-    <section>
-        <h2>About Me</h2>
-        <p>Hello! I am passionate about web development and learning new technologies.</p>
-    </section>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Skills</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
 
-    <section>
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-        </ul>
-    </section>
+</nav>
 
-    <section>
-        <h2>Projects</h2>
-        <ul>
-            <li>Portfolio Website</li>
-            <li>Student Management System</li>
-            <li>Calculator</li>
-        </ul>
-    </section>
+<section class="hero">
 
-    <section>
-        <h2>Contact</h2>
-        <p>Email: yourname@email.com</p>
-        <p>Phone: +91 9876543210</p>
-    </section>
+<div class="profile">
+<img src="https://via.placeholder.com/300" alt="Profile">
+</div>
 
-    <footer>
-        <p>&copy; 2026 Your Name</p>
-    </footer>
+<div class="content">
+
+<h1>Hello, I'm <br><span style="color:#ffe600;">Your Name</span></h1>
+
+<h3>Web Developer | Designer | Student</h3>
+
+<p>
+Welcome to my personal portfolio website.
+I enjoy creating beautiful, responsive, and user-friendly websites.
+This portfolio showcases my skills, projects, and achievements.
+</p>
+
+<a href="#" class="btn">Download CV</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>My Skills</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>HTML</h3>
+<p>Build responsive web pages.</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>Create attractive modern designs.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Add interactivity to websites.</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>Programming & automation.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Personal responsive portfolio.</p>
+</div>
+
+<div class="card">
+<h3>College Website</h3>
+<p>Responsive educational website.</p>
+</div>
+
+<div class="card">
+<h3>Management System</h3>
+<p>Simple CRUD application.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Contact Me</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Email</h3>
+<p>yourname@email.com</p>
+</div>
+
+<div class="card">
+<h3>Phone</h3>
+<p>+91 98765 43210</p>
+</div>
+
+<div class="card">
+<h3>Location</h3>
+<p>Kerala, India</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>© 2026 Your Name | Portfolio Website</h3>
+
+</footer>
 
 </body>
 </html>
