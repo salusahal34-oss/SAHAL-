@@ -14,8 +14,8 @@
 }
 
 body{
-    background:linear-gradient(135deg,#6a11cb,#2575fc);
-    color:#fff;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#333;
 }
 
 /* Navigation */
@@ -23,14 +23,15 @@ nav{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    padding:20px 8%;
-    background:rgba(255,255,255,0.08);
+    padding:20px 10%;
+    background:rgba(255,255,255,0.15);
     backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
 }
 
 nav h2{
-    color:#fff;
-    letter-spacing:2px;
+    color:white;
 }
 
 nav ul{
@@ -39,125 +40,168 @@ nav ul{
 }
 
 nav ul li{
-    margin-left:25px;
+    margin-left:20px;
 }
 
 nav ul li a{
     color:white;
     text-decoration:none;
     font-weight:bold;
+    transition:.3s;
 }
 
 nav ul li a:hover{
-    color:yellow;
+    color:#ffe600;
 }
 
-/* Hero */
+/* Hero Section */
+
 .hero{
     display:flex;
-    justify-content:center;
+    justify-content:space-between;
     align-items:center;
+    padding:70px 10%;
+    color:white;
     flex-wrap:wrap;
-    min-height:90vh;
-    padding:40px;
 }
 
-.profile{
-    width:280px;
-    height:280px;
-    border-radius:50%;
-    background:#fff;
-    padding:8px;
-    margin:20px;
-    box-shadow:0 0 30px rgba(255,255,255,.4);
-}
-
-.profile img{
-    width:100%;
-    height:100%;
-    border-radius:50%;
-    object-fit:cover;
-}
-
-.content{
+.hero-text{
     max-width:550px;
-    margin:20px;
 }
 
-.content h1{
+.hero h1{
     font-size:50px;
 }
 
-.content h3{
+.hero span{
     color:#ffe600;
-    margin:15px 0;
 }
 
-.content p{
-    line-height:1.8;
+.hero p{
+    margin:20px 0;
+    line-height:1.7;
 }
 
 .btn{
     display:inline-block;
-    margin-top:25px;
-    padding:12px 28px;
+    padding:12px 30px;
     background:#ffe600;
-    color:#000;
+    color:black;
     border-radius:30px;
     text-decoration:none;
     font-weight:bold;
+    transition:.3s;
 }
 
 .btn:hover{
+    transform:scale(1.05);
     background:white;
 }
 
-/* Cards */
-.section{
+.hero img{
+    width:300px;
+    border-radius:50%;
+    border:8px solid white;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+/* Sections */
+
+section{
     padding:60px 10%;
 }
 
-.section h2{
+.title{
     text-align:center;
+    color:white;
     margin-bottom:40px;
     font-size:35px;
 }
 
-.cards{
+/* About */
+
+.about{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+/* Skills */
+
+.skill-container{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
     gap:25px;
 }
 
-.card{
+.skill{
     background:white;
-    color:#333;
-    padding:25px;
+    padding:30px;
     border-radius:15px;
     text-align:center;
     transition:.3s;
 }
 
-.card:hover{
+.skill:hover{
     transform:translateY(-10px);
-    box-shadow:0 15px 30px rgba(0,0,0,.3);
+    background:#ffe600;
 }
 
-/* Footer */
+/* Projects */
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.project img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.project:hover{
+    transform:scale(1.05);
+}
+
+/* Contact */
+
+.contact{
+    background:white;
+    border-radius:20px;
+    text-align:center;
+    padding:40px;
+}
+
+.contact p{
+    margin:15px;
+}
+
 footer{
     text-align:center;
-    padding:25px;
-    background:rgba(0,0,0,.2);
-    margin-top:40px;
+    color:white;
+    padding:20px;
 }
 </style>
 
 </head>
-
 <body>
 
 <nav>
-<h2>My Portfolio</h2>
+<h2>Portfolio</h2>
 
 <ul>
 <li><a href="#">Home</a></li>
@@ -171,103 +215,122 @@ footer{
 
 <section class="hero">
 
-<div class="profile">
-<img src="https://via.placeholder.com/300" alt="Profile">
-</div>
-
-<div class="content">
-
-<h1>Hello, I'm <br><span style="color:#ffe600;">Your Name</span></h1>
+<div class="hero-text">
+<h1>Hello, I'm <span>Your Name</span></h1>
 
 <h3>Web Developer | Designer | Student</h3>
 
 <p>
-Welcome to my personal portfolio website.
-I enjoy creating beautiful, responsive, and user-friendly websites.
-This portfolio showcases my skills, projects, and achievements.
+I enjoy creating beautiful, responsive, and user-friendly websites using
+HTML, CSS, and JavaScript. I am passionate about learning new technologies
+and building creative digital experiences.
 </p>
 
 <a href="#" class="btn">Download CV</a>
 
 </div>
 
+<div>
+<img src="https://via.placeholder.com/300" alt="Profile">
+</div>
+
 </section>
 
-<section class="section">
+<section>
 
-<h2>My Skills</h2>
+<h2 class="title">About Me</h2>
 
-<div class="cards">
+<div class="about">
 
-<div class="card">
+<p>
+I am a passionate web developer who enjoys designing modern websites with
+clean layouts and attractive colors. I continuously improve my skills and
+love solving real-world problems through technology.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">My Skills</h2>
+
+<div class="skill-container">
+
+<div class="skill">
 <h3>HTML</h3>
-<p>Build responsive web pages.</p>
+<p>Responsive Website Design</p>
 </div>
 
-<div class="card">
+<div class="skill">
 <h3>CSS</h3>
-<p>Create attractive modern designs.</p>
+<p>Modern UI & Animations</p>
 </div>
 
-<div class="card">
+<div class="skill">
 <h3>JavaScript</h3>
-<p>Add interactivity to websites.</p>
+<p>Interactive Web Applications</p>
 </div>
 
-<div class="card">
+<div class="skill">
 <h3>Python</h3>
-<p>Programming & automation.</p>
+<p>Programming & Automation</p>
 </div>
 
 </div>
 
 </section>
 
-<section class="section">
+<section>
 
-<h2>Projects</h2>
+<h2 class="title">Projects</h2>
 
-<div class="cards">
+<div class="project-container">
 
-<div class="card">
+<div class="project">
+<img src="https://picsum.photos/400/250?1">
+<div class="project-content">
 <h3>Portfolio Website</h3>
-<p>Personal responsive portfolio.</p>
+<p>Personal responsive portfolio website.</p>
+</div>
 </div>
 
-<div class="card">
+<div class="project">
+<img src="https://picsum.photos/400/250?2">
+<div class="project-content">
 <h3>College Website</h3>
-<p>Responsive educational website.</p>
+<p>Modern website for educational institutions.</p>
+</div>
 </div>
 
-<div class="card">
-<h3>Management System</h3>
-<p>Simple CRUD application.</p>
+<div class="project">
+<img src="https://picsum.photos/400/250?3">
+<div class="project-content">
+<h3>Business Landing Page</h3>
+<p>Creative landing page with modern UI.</p>
+</div>
 </div>
 
 </div>
 
 </section>
 
-<section class="section">
+<section>
 
-<h2>Contact Me</h2>
+<h2 class="title">Contact</h2>
 
-<div class="cards">
+<div class="contact">
 
-<div class="card">
-<h3>Email</h3>
-<p>yourname@email.com</p>
-</div>
+<h3>Let's Connect</h3>
 
-<div class="card">
-<h3>Phone</h3>
-<p>+91 98765 43210</p>
-</div>
+<p>📧 yourname@email.com</p>
 
-<div class="card">
-<h3>Location</h3>
-<p>Kerala, India</p>
-</div>
+<p>📱 +91 98765 43210</p>
+
+<p>📍 Kerala, India</p>
+
+<a href="#" class="btn">Send Message</a>
 
 </div>
 
@@ -275,7 +338,7 @@ This portfolio showcases my skills, projects, and achievements.
 
 <footer>
 
-<h3>© 2026 Your Name | Portfolio Website</h3>
+<p>© 2026 Your Name | All Rights Reserved</p>
 
 </footer>
 
